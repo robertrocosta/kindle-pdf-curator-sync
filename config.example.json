@@ -1,0 +1,7 @@
+{
+  "kindle_email": "seu_usuario@kindle.com",
+  "smtp_user": "seu_email@gmail.com",
+  "smtp_preset": "gmail",
+  "staging_dir": "./staging_kindle",
+  "subpasta_kindle": ""
+}
